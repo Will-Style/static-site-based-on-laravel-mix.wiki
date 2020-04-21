@@ -17,7 +17,8 @@ https://developers.google.com/web/fundamentals/accessibility?hl=ja
 ```
 .sr-only.sr-only-focusable
 ```
-```.sr-only{
+```
+.sr-only{
     border: 0;
     clip: rect(0, 0, 0, 0);
     height: 1px;
@@ -34,4 +35,5 @@ https://developers.google.com/web/fundamentals/accessibility?hl=ja
     overflow: visible;
     position: static;
     width: auto;
-}```
+}
+```
